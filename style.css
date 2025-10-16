@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Goldman";
+  background-image: url("background.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+   position: relative;      
+  min-height: 100vh; 
+}
+
+h1, p {
+  text-align: center;
+}
+
+.p1 {
+  margin-top: 150px;
+  font-size: 3rem;
+}
+
+nav {
+  display: flex;
+  width: 100%;
+  padding: 1rem;
+  min-height: 10vh;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: auto;
+  background: #00a8c7;
+  justify-content: space-between;
+  position: fixed;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+}
+nav li {
+  font-size: 2.5rem;
+  padding: 0 4rem;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+nav a:hover {
+color: #ffd700;
+}
+nav img {
+  width: 5vw;
+}
+
+.main-content {
+  padding-top: 5rem;
+  text-align: center;
+  margin-bottom: 8rem;
+}
+
+.section {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 5rem;
+}
+
+.section img {
+  width: 180px;
+  height: 130px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.section p {
+  width: 60%;
+  font-size: 1.8rem;
+  line-height: 1.6;
+}
+
+
+footer {
+  position: absolute;      
+  width: 100%;
+  background-color: #00a8c7;
+  color: white;
+  text-align: center;      
+  padding: 1.5rem 0;       
+  font-size: 1.4rem;
+
+}
+
+nav ul {
+  display: flex;          
+  align-items: center;
+  list-style: none;
+}
+
+nav li {
+  position: relative;      
+  margin: 0 20px;
+}
+
+.dropdown-content {
+  display: none;           
+  flex-direction: column; 
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 150px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+
+.dropdown-content a {
+  padding: 10px;
+  color: black;
+  text-decoration: none;
+}
+
+.dropdown:hover > a {
+  color: #ffd700;
+  background-color: white;
+}
+.dropdown-content a:hover {
+  background-color: white
+}
+
+
+
+
